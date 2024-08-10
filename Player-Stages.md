@@ -132,3 +132,190 @@ PlayerStages.addBlockUse("one", [<block:minecraft:deepslate>, <block:minecraft:g
 | stage         | String      | Stage       | `"one"`   |
 | block         | Block[]       | A block that will be limited in the possibility of use | `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
 <br>
+
+```ts
+PlayerStages.addBlockBreak(String stage, BlockState block);
+
+PlayerStages.addBlockBreak("one", <blockstate:minecraft:deepslate>);
+```
+| Param         | type        | Description | Example |
+| ------------- | ----------- | ----------- | ------- |
+| stage         | String      | Stage       | `"one"`   |
+| block         | BlockState       | A block that will be limited in the possibility of break | `<blockstate:minecraft:deepslate>` |
+<br>
+
+```ts
+PlayerStages.addBlockBreak(String stage, BlockState[] block);
+
+PlayerStages.addBlockBreak("one", [<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]);
+```
+| Param         | type        | Description | Example |
+| ------------- | ----------- | ----------- | ------- |
+| stage         | String      | Stage       | `"one"`   |
+| block         | BlockState[]       | A block that will be limited in the possibility of break | `[<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]` |
+<br>
+
+```ts
+PlayerStages.addBlockBreak(String stage, Block block);
+
+PlayerStages.addBlockBreak("one", <block:minecraft:deepslate>);
+```
+| Param         | type        | Description | Example |
+| ------------- | ----------- | ----------- | ------- |
+| stage         | String      | Stage       | `"one"`   |
+| block         | Block       | A block that will be limited in the possibility of break | `<block:minecraft:deepslate>` |
+<br>
+
+```ts
+PlayerStages.addBlockBreak(String stage, Block[] block);
+
+PlayerStages.addBlockBreak("one", [<block:minecraft:deepslate>, <block:minecraft:grass_block>]);
+```
+| Param         | type        | Description | Example |
+| ------------- | ----------- | ----------- | ------- |
+| stage         | String      | Stage       | `"one"`   |
+| block         | Block[]       | A block that will be limited in the possibility of break | `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
+<br>
+
+```ts
+PlayerStages.addEffect(String stage, MobEffect effects, int level, ApplyType applyType);
+
+PlayerStages.addEffect("one", <mobeffect:minecraft:luck>, 1, <constant:ps:applytype:less>);
+```
+| Param     | type      | Description                                         | Example                         |
+|-----------|-----------|-----------------------------------------------------|---------------------------------|
+| stage     | String    | Stage                                               | `"one"`                         |
+| effects   | MobEffect | An effect that will not work until there is a stage | `<mobeffect:minecraft:luck>`    |
+| level     | int       | Effect level                                        | `1`                             |
+| applyType | ApplyType | Restriction condition                               | `<constant:ps:applytype:less>`  |
+```ts
+<constant:ps:applytype:less>
+<constant:ps:applytype:less_equal>
+<constant:ps:applytype:greater>
+<constant:ps:applytype:greater_equal>
+<constant:ps:applytype:equal>
+```
+<br>
+
+
+```ts
+PlayerStages.addEffect(String stage, MobEffect[] effects, int level, ApplyType applyType);
+
+PlayerStages.addEffect("one", [<mobeffect:minecraft:luck>, <mobeffect:minecraft:haste>], 1, <constant:ps:applytype:less>);
+```
+| Param     | type        | Description                                         | Example                                                     |
+|-----------|-------------|-----------------------------------------------------|-------------------------------------------------------------|
+| stage     | String      | Stage                                               | `"one"`                                                     |
+| effects   | MobEffect[] | An effect that will not work until there is a stage | `[<mobeffect:minecraft:luck>, <mobeffect:minecraft:haste>]` |
+| level     | int         | Effect level                                        | `1`                                                         |
+| applyType | ApplyType   | Restriction condition                               | `<constant:ps:applytype:less>`                              |
+```ts
+<constant:ps:applytype:less>
+<constant:ps:applytype:less_equal>
+<constant:ps:applytype:greater>
+<constant:ps:applytype:greater_equal>
+<constant:ps:applytype:equal>
+```
+<br>
+
+```ts
+PlayerStages.addEnchant(String stage, Enchantment enchantment, int level, ApplyType applyType);
+
+PlayerStages.addEnchant("one", <enchantment:minecraft:looting>, 1, <constant:ps:applytype:less>);
+```
+| Param        | type        | Description                          | Example                           |
+|--------------|-------------|--------------------------------------|-----------------------------------|
+| stage        | String      | Stage                                | `"one"`                           |
+| enchantment  | Enchantment | The enchantment that will be limited | `<enchantment:minecraft:looting>` |
+| level        | int         | Enchantment level                    | `1`                               |
+| applyType    | ApplyType   | Restriction condition                | `<constant:ps:applytype:less>`    |
+```ts
+<constant:ps:applytype:less>
+<constant:ps:applytype:less_equal>
+<constant:ps:applytype:greater>
+<constant:ps:applytype:greater_equal>
+<constant:ps:applytype:equal>
+```
+<br>
+
+```ts
+PlayerStages.addEnchant(String stage, Enchantment[] enchantment, int level, ApplyType applyType);
+
+PlayerStages.addEnchant("one", [<enchantment:minecraft:looting>, <enchantment:minecraft:flame>], 1, <constant:ps:applytype:less>);
+```
+| Param        | type          | Description                          | Example                                                             |
+|--------------|---------------|--------------------------------------|---------------------------------------------------------------------|
+| stage        | String        | Stage                                | `"one"`                                                             |
+| enchantment  | Enchantment[] | The enchantment that will be limited | `[<enchantment:minecraft:looting>, <enchantment:minecraft:flame>] ` |
+| level        | int           | Enchantment level                    | `1`                                                                 |
+| applyType    | ApplyType     | Restriction condition                | `<constant:ps:applytype:less>`                                      |
+```ts
+<constant:ps:applytype:less>
+<constant:ps:applytype:less_equal>
+<constant:ps:applytype:greater>
+<constant:ps:applytype:greater_equal>
+<constant:ps:applytype:equal>
+```
+<br>
+
+```ts
+PlayerStages.addEnchantAnvil(String stage, Enchantment enchantment, int level, ApplyType applyType);
+
+PlayerStages.addEnchantAnvil("one", <enchantment:minecraft:looting>, 1, <constant:ps:applytype:less>);
+```
+| Param        | type        | Description                          | Example                           |
+|--------------|-------------|--------------------------------------|-----------------------------------|
+| stage        | String      | Stage                                | `"one"`                           |
+| enchantment  | Enchantment | The enchantment that will be limited | `<enchantment:minecraft:looting>` |
+| level        | int         | Enchantment level                    | `1`                               |
+| applyType    | ApplyType   | Restriction condition                | `<constant:ps:applytype:less>`    |
+```ts
+<constant:ps:applytype:less>
+<constant:ps:applytype:less_equal>
+<constant:ps:applytype:greater>
+<constant:ps:applytype:greater_equal>
+<constant:ps:applytype:equal>
+```
+<br>
+
+```ts
+PlayerStages.addEnchantAnvil(String stage, Enchantment[] enchantment, int level, ApplyType applyType);
+
+PlayerStages.addEnchantAnvil("one", [<enchantment:minecraft:looting>, <enchantment:minecraft:flame>], 1, <constant:ps:applytype:less>);
+```
+| Param        | type          | Description                          | Example                                                             |
+|--------------|---------------|--------------------------------------|---------------------------------------------------------------------|
+| stage        | String        | Stage                                | `"one"`                                                             |
+| enchantment  | Enchantment[] | The enchantment that will be limited | `[<enchantment:minecraft:looting>, <enchantment:minecraft:flame>] ` |
+| level        | int           | Enchantment level                    | `1`                                                                 |
+| applyType    | ApplyType     | Restriction condition                | `<constant:ps:applytype:less>`                                      |
+```ts
+<constant:ps:applytype:less>
+<constant:ps:applytype:less_equal>
+<constant:ps:applytype:greater>
+<constant:ps:applytype:greater_equal>
+<constant:ps:applytype:equal>
+```
+<br>
+
+```ts
+PlayerStages.addTame(String stage, EntityType<?> entityType);
+
+PlayerStages.addTame("one", <entitytype:minecraft:cow>);
+```
+| Param        | type           | Description                                    | Example                        |
+|--------------|----------------|------------------------------------------------|--------------------------------|
+| stage        | String         | Stage                                          | `"one"`                        |
+| entityType   | EntityType<?>  | An animal that cannot be bred without a stage  | `<entitytype:minecraft:cow>`   |
+<br>
+
+```ts
+PlayerStages.addTame(String stage, EntityType<?>[] entityType);
+
+PlayerStages.addTame("one", [<entitytype:minecraft:cow>, <entitytype:minecraft:cat>]);
+```
+| Param        | type            | Description                                    | Example                                                    |
+|--------------|-----------------|------------------------------------------------|------------------------------------------------------------|
+| stage        | String          | Stage                                          | `"one"`                                                    |
+| entityType   | EntityType<?>[] | An animal that cannot be bred without a stage  | `[<entitytype:minecraft:cow>, <entitytype:minecraft:cat>]` |
+<br>
