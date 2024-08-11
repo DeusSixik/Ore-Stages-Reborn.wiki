@@ -6,10 +6,10 @@ PlayerStages.addArmor(String stage, ItemStack item);
 
 PlayerStages.addArmor("one", <item:minecraft:iron_chestplate>);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| item         | ItemStack | An item that will be restricted | `<item:minecraft:iron_chestplate>` |
+| Param | type      | Description                     | Example                            |
+|-------|-----------|---------------------------------|------------------------------------|
+| stage | String    | Stage                           | `"one"`                            |
+| item  | ItemStack | An item that will be restricted | `<item:minecraft:iron_chestplate>` |
 <br>
 
 ```ts
@@ -17,10 +17,10 @@ PlayerStages.addArmor(String stage, ItemStack[] items);
 
 PlayerStages.addArmor("one", [<item:minecraft:iron_chestplate>, <item:minecraft:iron_chestplate>]);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| items         | ItemStack[] | An item that will be restricted | `[<item:minecraft:iron_chestplate>, <item:minecraft:iron_chestplate>]` |
+| Param | type        | Description                     | Example                                                                |
+|-------|-------------|---------------------------------|------------------------------------------------------------------------|
+| stage | String      | Stage                           | `"one"`                                                                |
+| items | ItemStack[] | An item that will be restricted | `[<item:minecraft:iron_chestplate>, <item:minecraft:iron_chestplate>]` |
 <br>
 
 ```ts
@@ -28,10 +28,10 @@ PlayerStages.addBlockPlace(String stage, Block block);
 
 PlayerStages.addBlockPlace("one", <block:minecraft:grass_block>);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | Block       | A block that will be limited in the possibility of placement | `<block:minecraft:grass_block>` |
+| Param | type   | Description                                                  | Example                         |
+|-------|--------|--------------------------------------------------------------|---------------------------------|
+| stage | String | Stage                                                        | `"one"`                         |
+| block | Block  | A block that will be limited in the possibility of placement | `<block:minecraft:grass_block>` |
 <br>
 
 ```ts
@@ -39,10 +39,10 @@ PlayerStages.addBlockPlace(String stage, Block[] block);
 
 PlayerStages.addBlockPlace("one", [<block:minecraft:grass_block>, <block:minecraft:deepslate>]);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | Block[]       | A block that will be limited in the possibility of placement | `[<block:minecraft:grass_block>, <block:minecraft:deepslate>]` |
+| Param | type    | Description                                                  | Example                                                        |
+|-------|---------|--------------------------------------------------------------|----------------------------------------------------------------|
+| stage | String  | Stage                                                        | `"one"`                                                        |
+| block | Block[] | A block that will be limited in the possibility of placement | `[<block:minecraft:grass_block>, <block:minecraft:deepslate>]` |
 <br>
 
 ```ts
@@ -50,10 +50,10 @@ PlayerStages.addBlockPlace(String stage, BlockState block);
 
 PlayerStages.addBlockPlace("one", <blockstate:minecraft:deepslate:axis=y>);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | BlockState  | A block that will be limited in the possibility of placement | `<blockstate:minecraft:deepslate:axis=y>` |
+| Param | type       | Description                                                  | Example                                   |
+|-------|------------|--------------------------------------------------------------|-------------------------------------------|
+| stage | String     | Stage                                                        | `"one"`                                   |
+| block | BlockState | A block that will be limited in the possibility of placement | `<blockstate:minecraft:deepslate:axis=y>` |
 <br>
 
 ```ts
@@ -61,10 +61,10 @@ PlayerStages.addBlockPlace(String stage, BlockState[] block);
 
 PlayerStages.addBlockPlace("one", [<blockstate:minecraft:deepslate:axis=y>, <blockstate:minecraft:grass_block:snowy=false>]);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | BlockState[]  | A block that will be limited in the possibility of placement | `[<blockstate:minecraft:deepslate:axis=y>, <blockstate:minecraft:grass_block:snowy=false>]` |
+| Param | type         | Description                                                  | Example                                                                                     |
+|-------|--------------|--------------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| stage | String       | Stage                                                        | `"one"`                                                                                     |
+| block | BlockState[] | A block that will be limited in the possibility of placement | `[<blockstate:minecraft:deepslate:axis=y>, <blockstate:minecraft:grass_block:snowy=false>]` |
 <br>
 
 ```ts
@@ -72,10 +72,10 @@ PlayerStages.addBlockUse(String stage, Block block);
 
 PlayerStages.addBlockUse("one", <block:minecraft:deepslate>);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | Block       | A block that will be limited in the possibility of use | `<block:minecraft:deepslate>` |
+| Param | type   | Description                                            | Example                       |
+|-------|--------|--------------------------------------------------------|-------------------------------|
+| stage | String | Stage                                                  | `"one"`                       |
+| block | Block  | A block that will be limited in the possibility of use | `<block:minecraft:deepslate>` |
 <br>
 
 ```ts
@@ -83,10 +83,10 @@ PlayerStages.addBlockUse(String stage, Block[] block);
 
 PlayerStages.addBlockUse("one", [<block:minecraft:deepslate>, <block:minecraft:grass_block>]);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | Block[]       | A block that will be limited in the possibility of use | `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
+| Param | type    | Description                                            | Example                                                        |
+|-------|---------|--------------------------------------------------------|----------------------------------------------------------------|
+| stage | String  | Stage                                                  | `"one"`                                                        |
+| block | Block[] | A block that will be limited in the possibility of use | `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
 <br>
 
 ```ts
@@ -94,10 +94,10 @@ PlayerStages.addBlockUse(String stage, BlockState block);
 
 PlayerStages.addBlockUse("one", <blockstate:minecraft:deepslate>);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | BlockState       | A block that will be limited in the possibility of use | `<blockstate:minecraft:deepslate>` |
+| Param | type       | Description                                            | Example                            |
+|-------|------------|--------------------------------------------------------|------------------------------------|
+| stage | String     | Stage                                                  | `"one"`                            |
+| block | BlockState | A block that will be limited in the possibility of use | `<blockstate:minecraft:deepslate>` |
 <br>
 
 ```ts
@@ -105,10 +105,10 @@ PlayerStages.addBlockUse(String stage, BlockState[] block);
 
 PlayerStages.addBlockUse("one", [<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | BlockState[]       | A block that will be limited in the possibility of use | `[<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]` |
+| Param | type         | Description                                            | Example                                                                  |
+|-------|--------------|--------------------------------------------------------|--------------------------------------------------------------------------|
+| stage | String       | Stage                                                  | `"one"`                                                                  |
+| block | BlockState[] | A block that will be limited in the possibility of use | `[<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]` |
 <br>
 
 ```ts
@@ -116,10 +116,10 @@ PlayerStages.addBlockUse(String stage, Block block);
 
 PlayerStages.addBlockUse("one", <block:minecraft:deepslate>);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | Block       | A block that will be limited in the possibility of use | `<block:minecraft:deepslate>` |
+| Param | type   | Description                                            | Example                       |
+|-------|--------|--------------------------------------------------------|-------------------------------|
+| stage | String | Stage                                                  | `"one"`                       |
+| block | Block  | A block that will be limited in the possibility of use | `<block:minecraft:deepslate>` |
 <br>
 
 ```ts
@@ -127,10 +127,10 @@ PlayerStages.addBlockUse(String stage, Block[] block);
 
 PlayerStages.addBlockUse("one", [<block:minecraft:deepslate>, <block:minecraft:grass_block>]);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | Block[]       | A block that will be limited in the possibility of use | `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
+| Param | type    | Description                                            | Example                                                        |
+|-------|---------|--------------------------------------------------------|----------------------------------------------------------------|
+| stage | String  | Stage                                                  | `"one"`                                                        |
+| block | Block[] | A block that will be limited in the possibility of use | `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
 <br>
 
 ```ts
@@ -138,10 +138,10 @@ PlayerStages.addBlockBreak(String stage, BlockState block);
 
 PlayerStages.addBlockBreak("one", <blockstate:minecraft:deepslate>);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | BlockState       | A block that will be limited in the possibility of break | `<blockstate:minecraft:deepslate>` |
+| Param | type       | Description                                              | Example                            |
+|-------|------------|----------------------------------------------------------|------------------------------------|
+| stage | String     | Stage                                                    | `"one"`                            |
+| block | BlockState | A block that will be limited in the possibility of break | `<blockstate:minecraft:deepslate>` |
 <br>
 
 ```ts
@@ -149,10 +149,10 @@ PlayerStages.addBlockBreak(String stage, BlockState[] block);
 
 PlayerStages.addBlockBreak("one", [<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | BlockState[]       | A block that will be limited in the possibility of break | `[<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]` |
+| Param | type         | Description                                              | Example                                                                  |
+|-------|--------------|----------------------------------------------------------|--------------------------------------------------------------------------|
+| stage | String       | Stage                                                    | `"one"`                                                                  |
+| block | BlockState[] | A block that will be limited in the possibility of break | `[<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]` |
 <br>
 
 ```ts
@@ -160,10 +160,10 @@ PlayerStages.addBlockBreak(String stage, Block block);
 
 PlayerStages.addBlockBreak("one", <block:minecraft:deepslate>);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | Block       | A block that will be limited in the possibility of break | `<block:minecraft:deepslate>` |
+| Param        | type       | Description                                              | Example                       |
+|--------------|------------|----------------------------------------------------------|-------------------------------|
+| stage        | String     | Stage                                                    | `"one"`                       |
+| block        | Block      | A block that will be limited in the possibility of break | `<block:minecraft:deepslate>` |
 <br>
 
 ```ts
@@ -171,10 +171,54 @@ PlayerStages.addBlockBreak(String stage, Block[] block);
 
 PlayerStages.addBlockBreak("one", [<block:minecraft:deepslate>, <block:minecraft:grass_block>]);
 ```
-| Param         | type        | Description | Example |
-| ------------- | ----------- | ----------- | ------- |
-| stage         | String      | Stage       | `"one"`   |
-| block         | Block[]       | A block that will be limited in the possibility of break | `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
+| Param | type    | Description                                              | Example                                                        |
+|-------|---------|----------------------------------------------------------|----------------------------------------------------------------|
+| stage | String  | Stage                                                    | `"one"`                                                        |
+| block | Block[] | A block that will be limited in the possibility of break | `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
+<br>
+
+```ts
+PlayerStages.addBlockExplosion(String stage, BlockState block);
+
+PlayerStages.addBlockExplosion("one", <blockstate:minecraft:deepslate>);
+```
+| Param         | type           | Description                                              | Example                            |
+|---------------|----------------|----------------------------------------------------------|------------------------------------|
+| stage         | String         | Stage                                                    | `"one"`                            |
+| block         | BlockState     | A block that cannot be blown up while there is no stage  | `<blockstate:minecraft:deepslate>` |
+<br>
+
+```ts
+PlayerStages.addBlockExplosion(String stage, BlockState[] block);
+
+PlayerStages.addBlockExplosion("one", [<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]);
+```
+| Param         | type         | Description                                              | Example                                                                  |
+|---------------|--------------|----------------------------------------------------------|--------------------------------------------------------------------------|
+| stage         | String       | Stage                                                    | `"one"`                                                                  |
+| block         | BlockState[] | A block that cannot be blown up while there is no stage  | `[<blockstate:minecraft:deepslate>, <blockstate:minecraft:grass_block>]` |
+<br>
+
+```ts
+PlayerStages.addBlockExplosion(String stage, Block block);
+
+PlayerStages.addBlockExplosion("one", <block:minecraft:deepslate>);
+```
+| Param       | type          | Description                                              | Example                        |
+|-------------|---------------|----------------------------------------------------------|--------------------------------|
+| stage       | String        | Stage                                                    | `"one"`                        |
+| block       | Block         | A block that cannot be blown up while there is no stage  | `<block:minecraft:deepslate>`  |
+<br>
+
+```ts
+PlayerStages.addBlockExplosion(String stage, Block[] block);
+
+PlayerStages.addBlockExplosion("one", [<block:minecraft:deepslate>, <block:minecraft:grass_block>]);
+```
+| Param       | type          | Description                                              | Example                                                         |
+|-------------|---------------|----------------------------------------------------------|-----------------------------------------------------------------|
+| stage       | String        | Stage                                                    | `"one"`                                                         |
+| block       | Block[]       | A block that cannot be blown up while there is no stage  |  `[<block:minecraft:deepslate>, <block:minecraft:grass_block>]` |
 <br>
 
 ```ts
@@ -297,6 +341,30 @@ PlayerStages.addEnchantAnvil("one", [<enchantment:minecraft:looting>, <enchantme
 <constant:ps:applytype:equal>
 ```
 <br>
+
+
+```ts
+PlayerStages.addEntityDamage(String stage, EntityType<?> entityType);
+
+PlayerStages.addEntityDamage("one", <entitytype:minecraft:cow>);
+```
+| Param        | type           | Description                        | Example                        |
+|--------------|----------------|------------------------------------|--------------------------------|
+| stage        | String         | Stage                              | `"one"`                        |
+| entityType   | EntityType<?>  | A creature that cannot be damaged  | `<entitytype:minecraft:cow>`   |
+<br>
+
+```ts
+PlayerStages.addEntityDamage(String stage, EntityType<?>[] entityType);
+
+PlayerStages.addEntityDamage("one", [<entitytype:minecraft:cow>, <entitytype:minecraft:cat>]);
+```
+| Param        | type            | Description                        | Example                                                    |
+|--------------|-----------------|------------------------------------|------------------------------------------------------------|
+| stage        | String          | Stage                              | `"one"`                                                    |
+| entityType   | EntityType<?>[] | A creature that cannot be damaged  | `[<entitytype:minecraft:cow>, <entitytype:minecraft:cat>]` |
+<br>
+
 
 ```ts
 PlayerStages.addTame(String stage, EntityType<?> entityType);
