@@ -397,6 +397,7 @@ PlayerStages.addKey("one", "key.left");
 |--------------|----------------|------------------------------------------------|--------------------------------|
 | stage        | String         | Stage                                          | `"one"`                        |
 | keys         | String         | The button to limit                            | `key.left`   |
+Use command `/sdm dumps keybinds`
 <br>
 
 ```ts
@@ -408,4 +409,5 @@ PlayerStages.addKey("one", ["key.left", "key.up"]);
 |--------------|-----------------|------------------------------------------------|------------------------------------------------------------|
 | stage        | String          | Stage                                          | `"one"`                                                    |
 | keys         | String[]        | The button to limit                            | `["key.left", "key.up"]` |
+Use command `/sdm dumps keybinds`
 <br>
