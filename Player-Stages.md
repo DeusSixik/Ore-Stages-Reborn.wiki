@@ -387,3 +387,25 @@ PlayerStages.addTame("one", [<entitytype:minecraft:cow>, <entitytype:minecraft:c
 | stage        | String          | Stage                                          | `"one"`                                                    |
 | entityType   | EntityType<?>[] | An animal that cannot be bred without a stage  | `[<entitytype:minecraft:cow>, <entitytype:minecraft:cat>]` |
 <br>
+
+```ts
+PlayerStages.addKey(String stage, String keys);
+
+PlayerStages.addKey("one", "key.left");
+```
+| Param        | type           | Description                                    | Example                        |
+|--------------|----------------|------------------------------------------------|--------------------------------|
+| stage        | String         | Stage                                          | `"one"`                        |
+| keys         | String         | The button to limit                            | `key.left`   |
+<br>
+
+```ts
+PlayerStages.addKey(String stage, String[] keys);
+
+PlayerStages.addKey("one", ["key.left", "key.up"]);
+```
+| Param        | type            | Description                                    | Example                                                    |
+|--------------|-----------------|------------------------------------------------|------------------------------------------------------------|
+| stage        | String          | Stage                                          | `"one"`                                                    |
+| keys         | String[]        | The button to limit                            | `["key.left", "key.up"]` |
+<br>
