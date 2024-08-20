@@ -1,9 +1,9 @@
 To work, you need to import a package `import mods.generationstages.GenerationStages;`
 
 ## Commands
-/ct dump gen_stages_biome - dump all bioms <br>
-/ct dump gen_stages_features - dump all features <br>
-/ct dump gen_stages_structures - dump all structures <br>
+`/ct dump gen_stages_biome` - dump all bioms <br>
+`/ct dump gen_stages_features` - dump all features <br>
+`/ct dump gen_stages_structures` - dump all structures <br>
 
 ### addStructureStage
 
