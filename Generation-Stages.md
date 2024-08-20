@@ -1,5 +1,10 @@
 To work, you need to import a package `import mods.generationstages.GenerationStages;`
 
+## Commands
+/ct dump gen_stages_biome - dump all bioms
+/ct dump gen_stages_features - dump all features
+/ct dump gen_stages_structures - dump all structures
+
 ### addStructureStage
 
 ***A method that allows you to limit the appearance of structures in the world***
