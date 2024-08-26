@@ -102,6 +102,8 @@ LootStages.addLootTableItem(String stage, ResourceLocation[] table, ItemStack[] 
 A method that will allow you to replace items from the loot tab with other items while the player has no stage
 
 ```ts
+LootStages.addLootTableItem((String stage, ResourceLocation table, ItemStack items, ItemStack replace);
+LootStages.addLootTableItem((String stage, ResourceLocation table, ItemStack[] items, ItemStack replace);
 LootStages.addLootTableItem(String stage, ResourceLocation[] table, ItemStack items, ItemStack replace);
 LootStages.addLootTableItem(String stage, ResourceLocation[] table, ItemStack[] items, ItemStack replace);
 ```
